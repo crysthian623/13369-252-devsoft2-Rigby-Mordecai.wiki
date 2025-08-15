@@ -1,2 +1,2 @@
-Welcome to the 13369-252-devsoft2-Rigby-Mordecai wiki!
+Este es el documento donde se puede visualizar el contenido de nuestra app de delivery Your Food:
 [Proyecto Delivery.pdf](https://github.com/user-attachments/files/21783358/Proyecto.Delivery.pdf)
