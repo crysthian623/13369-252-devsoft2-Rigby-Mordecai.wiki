@@ -1,1 +1,1 @@
-Welcome to the 13369-252-devsoft2-Rigby-Mordecai wiki!
+Bienvenid@ a nuestro repositorio donde vamos a estar alojando todos nuestros proyectos y trabajos durante el semestre en la materia de Desarrollo de Software II, integrantes del grupo: Crysthian Escobar, Juan Daniel Brand.
