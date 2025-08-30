@@ -1,2 +1,2 @@
-Este es nuestro (Crysthian Escobar 407458 y Juan Daniel Brand 407312) donde se puede visualizar los escenarios de calidad creados a partir de 2 atributos de calidad que evidenciamos dentro del caso de estudio de la empresa de contenido digital Foto Alpes:
+Este es nuestro documento (Crysthian Escobar 407458 y Juan Daniel Brand 407312) donde se puede visualizar los escenarios de calidad creados a partir de 2 atributos de calidad que evidenciamos dentro del caso de estudio de la empresa de contenido digital Foto Alpes:
 [Escenarios_de_Calidad_Crysthian_Escobar&Juan_Daniel_Brand.xlsx](https://github.com/user-attachments/files/22055532/Escenarios_de_Calidad_Crysthian_Escobar.Juan_Daniel_Brand.xlsx)
